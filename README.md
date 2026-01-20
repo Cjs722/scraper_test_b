@@ -29,4 +29,4 @@ need clarification.
 
 ### Submission
 
-Once you have completed the work, please create a pull request into this repo and tag Hunt and Paige as reviewers.
+Once you have completed the work, please create a pull request into this repo and tag Hunt (HuntBurdick) and Paige (paige-throck) as reviewers.
