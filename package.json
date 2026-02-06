@@ -1,0 +1,21 @@
+{
+  "name": "steel-target-scraper",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "start": "NODE_OPTIONS=--no-deprecation ts-node src/index.ts",
+    "start:debug": "DEBUG=1 ts-node src/index.ts",
+    "build": "tsc",
+    "start:dist": "node lib/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.4",
+    "playwright": "^1.58.1",
+    "steel-sdk": "^0.16.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

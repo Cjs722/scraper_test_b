@@ -1,32 +1,82 @@
-# scraper_test
+# Steel Playwright Scraper
 
-## Objective: Scrape Target Site
+This project is a Node.js + TypeScript scraper using Steel browser sessions with Playwright.
 
-Build a Node.js (TypeScript) scraper that uses Steel sessions with Playwright to
-collect specified data from a publicly available website. The goal is to prove
-you can implement the concept end to end; optimizations can come later.
+---
 
-## Resources
+## Objective
 
-- [Steel Playwright guide](https://docs.steel.dev/overview/guides/playwright-node)
-- [Target site](http://public.mygov.us/tx_abilene)
+Automate the following workflow:
 
-## Instructions
+1. Open the target website
+2. Click Address Lookup
+3. Search for address "100 Main St"
+4. Expand the Cases section
+5. Open "Junk Vehicles [ + Case 19-03802 ]"
+6. Log update rows containing:
 
-Visit the target website using a Steel session driven by Playwright and perform
-the following steps:
+- Case Archived on 10/11/2019 at 8:15 AM
+- Case Started on 07/25/2019 at 9:30 AM
 
-1. Click **Address Lookup** toward the bottom of the page.
-2. Search for the address `100 Main St` and submit the form.
-3. On the results page, expand the accordions and select **Junk Vehicles [ +
-   Case 19-03802 ]**.
-4. Print or log the update rows, ensuring the output contains:
-   - `Case Archived on 10/11/2019 at 8:15 AM`
-   - `Case Started on 07/25/2019 at 9:30 AM`
+---
 
-There is no strict deadline, but timely results are expected. Reach out if you
-need clarification.
+## Tech Stack
 
-### Submission
+- Node.js
+- TypeScript
+- Playwright
+- Steel SDK
 
-Once you have completed the work, please create a pull request into this repo and tag Hunt (HuntBurdick) and Paige (paige-throck) as reviewers.
+---
+
+## Setup
+
+Install dependencies:
+
+npm install
+
+---
+
+## Environment Variables
+
+Create a file named `.env` in the root of the project and add:
+
+STEEL_API_KEY=your_api_key_here
+TARGET_URL=https://target-site-url
+
+A template is provided in `.env.example`.
+
+---
+
+## Run
+
+Development:
+
+npm start
+
+
+
+Debug mode (saves screenshots):
+
+DEBUG=1 npm run start:debug
+
+
+
+Build compiled output:
+
+npm run build
+
+
+
+Run compiled version:
+
+npm run start:dist
+
+---
+
+## Notes
+
+- Uses Steel remote browser sessions.
+- Designed for SPA navigation (no full page reload assumptions).
+- Uses DOM-based s
+::contentReference[oaicite:0]{index=0}
